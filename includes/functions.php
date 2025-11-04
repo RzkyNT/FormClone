@@ -50,3 +50,20 @@ function sanitize($data) {
     }
     return htmlspecialchars($data, ENT_QUOTES, 'UTF-8');
 }
+
+function sanitizeCsvCell($value) {
+    if (is_array($value)) {
+        return array_map('sanitizeCsvCell', $value);
+    }
+    
+    $value = (string)$value;
+    
+    if (strlen($value) > 0) {
+        $firstChar = $value[0];
+        if (in_array($firstChar, ['=', '+', '-', '@', "\t", "\r"])) {
+            $value = "'" . $value;
+        }
+    }
+    
+    return $value;
+}

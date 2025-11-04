@@ -23,7 +23,7 @@ fprintf($output, chr(0xEF).chr(0xBB).chr(0xBF));
 
 $headers = ['No', 'Waktu'];
 foreach ($form['questions'] as $question) {
-    $headers[] = $question['title'];
+    $headers[] = sanitizeCsvCell($question['title']);
 }
 fputcsv($output, $headers);
 
@@ -38,9 +38,9 @@ foreach ($responses as $index => $response) {
         if (isset($response['answers'][$key])) {
             $answer = $response['answers'][$key];
             if (is_array($answer)) {
-                $row[] = implode(', ', $answer);
+                $row[] = sanitizeCsvCell(implode(', ', $answer));
             } else {
-                $row[] = $answer;
+                $row[] = sanitizeCsvCell($answer);
             }
         } else {
             $row[] = '';
