@@ -24,5 +24,21 @@ Aplikasi web kloning Google Forms yang dibangun menggunakan PHP native tanpa fra
 - Vanilla JavaScript
 - JSON file storage
 
+## Cara Menggunakan
+1. Buka aplikasi dan klik "Buat Formulir Baru"
+2. Isi judul dan deskripsi formulir
+3. Tambah pertanyaan dengan berbagai tipe (text, pilihan ganda, checkbox, dll)
+4. Simpan formulir
+5. Bagikan link formulir kepada responden
+6. Lihat respons di halaman "Respons"
+7. Export data ke CSV jika diperlukan
+
+## Keamanan
+- Semua input pengguna di-sanitasi menggunakan htmlspecialchars
+- CSV export dilindungi dari formula injection dengan sanitizeCsvCell
+- Session-based form management
+
 ## Recent Changes
 - 2025-11-04: Initial project setup
+- 2025-11-04: Implemented CSV injection protection
+- 2025-11-04: MVP completed and tested
