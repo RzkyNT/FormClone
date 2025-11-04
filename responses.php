@@ -18,11 +18,16 @@ $pageTitle = 'Respons - ' . sanitize($form['title']);
 
 <?php include 'includes/header.php'; ?>
 
-<nav class="navbar navbar-dark">
-    <div class="container-fluid">
-        <a href="index.php" class="navbar-brand mb-0 h1">
-            <i class="bi bi-arrow-left"></i> Kembali ke Dashboard
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); box-shadow: 0 2px 12px rgba(0,0,0,0.15);">
+    <div class="container-fluid px-4">
+        <a href="index.php" class="navbar-brand fw-bold">
+            <i class="bi bi-file-earmark-text-fill"></i> FormBuilder
         </a>
+        <div class="ms-auto">
+            <a href="dashboard.php" class="btn btn-light btn-sm">
+                <i class="bi bi-arrow-left"></i> Kembali ke Dashboard
+            </a>
+        </div>
     </div>
 </nav>
 

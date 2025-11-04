@@ -18,11 +18,11 @@ $submitted = isset($_GET['submitted']);
 
 <?php include 'includes/header.php'; ?>
 
-<nav class="navbar navbar-dark">
-    <div class="container-fluid">
-        <span class="navbar-brand mb-0 h1">
-            <i class="bi bi-file-earmark-text"></i> Google Forms Clone
-        </span>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); box-shadow: 0 2px 12px rgba(0,0,0,0.15);">
+    <div class="container-fluid px-4">
+        <a href="index.php" class="navbar-brand fw-bold">
+            <i class="bi bi-file-earmark-text-fill"></i> FormBuilder
+        </a>
     </div>
 </nav>
 
@@ -32,7 +32,7 @@ $submitted = isset($_GET['submitted']);
             <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
             <h3 class="mt-3">Respons Anda telah dikirim</h3>
             <p class="text-muted">Terima kasih telah mengisi formulir ini</p>
-            <a href="index.php" class="btn btn-primary mt-3">Kembali ke Dashboard</a>
+            <a href="index.php" class="btn btn-primary mt-3">Kembali ke Halaman Utama</a>
         </div>
     <?php else: ?>
         <div class="form-card">
