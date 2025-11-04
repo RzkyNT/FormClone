@@ -1,0 +1,12 @@
+# PHP
+*.log
+*.cache
+composer.phar
+vendor/
+
+# Data files
+data/*.json
+
+# System files
+.DS_Store
+Thumbs.db
